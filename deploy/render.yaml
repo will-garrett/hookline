@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: hookline-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: starter
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOOKLINE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: hookline-db
+          property: connectionString
+      - key: API_AUTH_TOKEN
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: STORAGE_DIR
+        value: /app/data
+
+  - type: worker
+    name: hookline-worker
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    dockerCommand: hookline worker --poll 2
+    envVars:
+      - key: HOOKLINE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: hookline-db
+          property: connectionString
+      - key: STORAGE_DIR
+        value: /app/data
+
+databases:
+  - name: hookline-db
+    plan: basic-256mb

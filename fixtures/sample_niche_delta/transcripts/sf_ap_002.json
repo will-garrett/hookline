@@ -1,0 +1,30 @@
+{
+  "video_id": "sf_ap_002",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "What if your cold open asked a question the table can't ignore?"
+    },
+    {
+      "start": 2.8,
+      "end": 9.0,
+      "text": "I structure every Starfinder hook in three beats: interrupt, stakes, promise."
+    },
+    {
+      "start": 9.0,
+      "end": 16.5,
+      "text": "First three seconds: pattern interrupt. Next seven: personal stakes for the crew."
+    },
+    {
+      "start": 16.5,
+      "end": 28.0,
+      "text": "Then I tease the framework viewers came for \u2014 tip, checklist, or secret."
+    },
+    {
+      "start": 28.0,
+      "end": 40.0,
+      "text": "Today we rebuild an opening from a failed session recording."
+    }
+  ]
+}

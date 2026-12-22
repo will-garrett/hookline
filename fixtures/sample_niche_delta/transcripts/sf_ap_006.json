@@ -1,0 +1,25 @@
+{
+  "video_id": "sf_ap_006",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Stop washing out your neon with default Foundry lights."
+    },
+    {
+      "start": 3.0,
+      "end": 10.0,
+      "text": "How do I light Starfinder scenes so tokens still pop on camera?"
+    },
+    {
+      "start": 10.0,
+      "end": 20.0,
+      "text": "Three lighting layers: ambient drift glow, practical neon, and token rim."
+    },
+    {
+      "start": 20.0,
+      "end": 32.0,
+      "text": "I'll show the exact settings that fixed our VTT actual play look."
+    }
+  ]
+}

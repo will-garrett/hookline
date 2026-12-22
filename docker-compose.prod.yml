@@ -1,0 +1,33 @@
+services:
+  caddy:
+    image: caddy:2.9-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  api:
+    restart: unless-stopped
+    environment:
+      HOOKLINE_ENV: production
+      API_AUTH_TOKEN: ${API_AUTH_TOKEN:?set API_AUTH_TOKEN}
+      DATABASE_URL: ${DATABASE_URL:?set DATABASE_URL}
+      CORS_ORIGINS: ${CORS_ORIGINS:-https://hookline.example.com}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+  worker:
+    restart: unless-stopped
+    environment:
+      HOOKLINE_ENV: production
+      DATABASE_URL: ${DATABASE_URL:?set DATABASE_URL}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+volumes:
+  caddy_data:
+  caddy_config:
