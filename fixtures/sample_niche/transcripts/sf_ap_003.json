@@ -1,0 +1,30 @@
+{
+  "video_id": "sf_ap_003",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Starship combat shouldn't feel like waiting in a loading screen."
+    },
+    {
+      "start": 4.0,
+      "end": 11.0,
+      "text": "Why does every turn stall? Because nobody owns the camera."
+    },
+    {
+      "start": 11.0,
+      "end": 20.0,
+      "text": "My fix: role-timed beats and a sixty-second hard cut rule."
+    },
+    {
+      "start": 20.0,
+      "end": 31.0,
+      "text": "I'll show the framework, then the edit pattern that saved our AP."
+    },
+    {
+      "start": 31.0,
+      "end": 50.0,
+      "text": "We start with helm calls, then engineering, then gunners \u2014 always."
+    }
+  ]
+}

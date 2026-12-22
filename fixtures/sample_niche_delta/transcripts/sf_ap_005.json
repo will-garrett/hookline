@@ -1,0 +1,30 @@
+{
+  "video_id": "sf_ap_005",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Your title is vague and your thumbnail is screaming everything."
+    },
+    {
+      "start": 3.0,
+      "end": 9.5,
+      "text": "Specificity beats cleverness \u2014 Marketing Skills 101 for TTRPG packaging."
+    },
+    {
+      "start": 9.5,
+      "end": 18.0,
+      "text": "I score titles on curiosity, benefit, length, and proof."
+    },
+    {
+      "start": 18.0,
+      "end": 27.5,
+      "text": "Watch me rebuild five underperforming actual play titles live."
+    },
+    {
+      "start": 27.5,
+      "end": 38.0,
+      "text": "Then we map hooks to the first thirty seconds."
+    }
+  ]
+}

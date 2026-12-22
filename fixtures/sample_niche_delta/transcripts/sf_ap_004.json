@@ -1,0 +1,30 @@
+{
+  "video_id": "sf_ap_004",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "Don't shred your voice trying to be every alien at once."
+    },
+    {
+      "start": 3.5,
+      "end": 10.0,
+      "text": "How do I keep Vesk gravel without hurting my throat?"
+    },
+    {
+      "start": 10.0,
+      "end": 18.0,
+      "text": "The tip is placement and tempo, not volume."
+    },
+    {
+      "start": 18.0,
+      "end": 29.0,
+      "text": "Here's my three-voice palette for Starfinder actual play NPCs."
+    },
+    {
+      "start": 29.0,
+      "end": 42.0,
+      "text": "We'll practice Shirren cadence next."
+    }
+  ]
+}

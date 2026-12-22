@@ -1,0 +1,35 @@
+{
+  "video_id": "sf_ap_001",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "Stop over-explaining every starship button before the fight starts."
+    },
+    {
+      "start": 3.2,
+      "end": 8.5,
+      "text": "I ruined three actual play episodes doing exactly that."
+    },
+    {
+      "start": 8.5,
+      "end": 14.0,
+      "text": "Here's the seven-mistake checklist that fixed our cadence."
+    },
+    {
+      "start": 14.0,
+      "end": 22.0,
+      "text": "Number one: treating roles like homework instead of camera beats."
+    },
+    {
+      "start": 22.0,
+      "end": 30.5,
+      "text": "By thirty seconds in, your viewers should feel the stakes, not the rulebook."
+    },
+    {
+      "start": 30.5,
+      "end": 45.0,
+      "text": "Mistake two is letting skill checks interrupt the narrative thread."
+    }
+  ]
+}

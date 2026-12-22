@@ -1,0 +1,25 @@
+{
+  "video_id": "sf_ap_007",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Patreon session zeroes are suddenly everywhere in TTRPG AP."
+    },
+    {
+      "start": 4.0,
+      "end": 12.0,
+      "text": "Should you gate character creation? Here's the packaging tradeoff."
+    },
+    {
+      "start": 12.0,
+      "end": 24.0,
+      "text": "I score the offer on clarity, benefit, and community risk."
+    },
+    {
+      "start": 24.0,
+      "end": 35.0,
+      "text": "Then we draft titles that don't feel bait-y."
+    }
+  ]
+}
